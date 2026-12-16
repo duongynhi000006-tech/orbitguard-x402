@@ -1,0 +1,113 @@
+{
+  "schema_version": "orbitguard_x402_testnet_v1.0",
+  "submission_status": "LOCAL_PRE_SUBMISSION_PENDING_AUDIT",
+  "network": "testnet",
+  "network_passphrase": "Test SDF Network ; September 2015",
+  "rpc_url": "https://soroban-testnet.stellar.org",
+  "explorer_contract_url": "https://stellar.expert/explorer/testnet/contract/CC4XKNO3EC7QSHVKTNOFMB7NM2EWJU2SL5AA2VUWOMA3NE4EKNNU43HA",
+  "stellar_cli_version": "30.0.1",
+  "soroban_sdk_version": "29",
+  "wasm_size_bytes": 18339,
+  "wasm_sha256": "4acdd54abedc86a3dc1ed016025ab0041d842e5181cfe01c94a0ef5713c2fe78",
+  "wasm_hash_onchain": "4acdd54abedc86a3dc1ed016025ab0041d842e5181cfe01c94a0ef5713c2fe78",
+  "contract_id": "CC4XKNO3EC7QSHVKTNOFMB7NM2EWJU2SL5AA2VUWOMA3NE4EKNNU43HA",
+  "native_xlm_sac_contract_id": "CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC",
+  "public_identities": {
+    "owner_public_key": "GBD4REXBVI3P6D2HJBQLCY7ZJ7CNBQLHNVWT43B2ZYHIV5VTMJIXELYV",
+    "agent_session_public_key": "GCH6OWMJ6DYYDVINTEHXTTQT3F5J5B6E4DVBYTJES3OJ2WXS2KDIFCRB",
+    "merchant_public_key": "GD4BZOUTYQS2D5S4IJMYONJ4CAALSRWK3MTSGTT73GRFPUZ5LS3ZTVIE",
+    "ephemeral_keys_wiped_after_deploy": true
+  },
+  "transactions": [
+    {
+      "step": "1_deploy_vault_contract",
+      "tx_hash": "98bd2da98d2d51bef210e679236928af8f27a17d4fea44c7bbec1a64b04872ae"
+    },
+    {
+      "step": "2_init_vault_policy",
+      "tx_hash": "caca8fb8581a581197ee9c8e689377f425a710083cb60f9e0adbbe28f35d2dd8"
+    },
+    {
+      "step": "3_fund_vault_25_xlm_sac",
+      "tx_hash": "fb14a0629d3410ece696371c453a9b0c39dd05b6078112fbe27c1b2ce4a4251c"
+    },
+    {
+      "step": "4_push_3_oracle_quotes",
+      "tx_hash": "392e112f35e780e9e390b99da7c9a0d768a366a152eb71a5091e24b82e8e90f4",
+      "output": {
+        "chainlink_usd_micro": 419400,
+        "median_usd_micro": 420000,
+        "redstone_usd_micro": 421200,
+        "reflector_usd_micro": 420000,
+        "spread_bps": 42,
+        "updated_at_sec": 1797366563
+      }
+    },
+    {
+      "step": "5_approve_x402_merchant",
+      "tx_hash": "2715dde954cbff07809106fd7fe013c98ab0208815d4ed580fcc91d62199a451",
+      "output": {
+        "approved": true,
+        "max_per_call_stroops": 50000000,
+        "settlement_count": 0,
+        "total_received_stroops": 0
+      }
+    },
+    {
+      "step": "6_settle_x402_usd_invoice_084",
+      "tx_hash": "35e3df192c0aa885cd84b05ccb0143941da63cdac04293054c5a9c2f61e48df6",
+      "invoice_id": "4c7f85ab47bce70d189363884be7586186fa2b5604ba7eaa94a3f1e6e8a55cac",
+      "output": {
+        "invoice_id": "4c7f85ab47bce70d189363884be7586186fa2b5604ba7eaa94a3f1e6e8a55cac",
+        "ledger_seq": 6268586,
+        "merchant": "GD4BZOUTYQS2D5S4IJMYONJ4CAALSRWK3MTSGTT73GRFPUZ5LS3ZTVIE",
+        "oracle_median_usd_micro": 420000,
+        "oracle_spread_bps": 42,
+        "rail_mode": 0,
+        "receipt_seq": 1,
+        "settled_stroops": 20000000,
+        "timestamp_sec": 1797366583,
+        "usd_micro": 840000
+      }
+    },
+    {
+      "step": "7_settle_mpp_stream_invoice_021",
+      "tx_hash": "77799382efb9b7838fdfaff602d497141c3458c1772ceff22b093422d5279fe5",
+      "invoice_id": "0d103edcc16ff74bb2a1740438c0963679cf5074f4e84218104edabbd8edd1bd",
+      "output": {
+        "invoice_id": "0d103edcc16ff74bb2a1740438c0963679cf5074f4e84218104edabbd8edd1bd",
+        "ledger_seq": 6268588,
+        "merchant": "GD4BZOUTYQS2D5S4IJMYONJ4CAALSRWK3MTSGTT73GRFPUZ5LS3ZTVIE",
+        "oracle_median_usd_micro": 420000,
+        "oracle_spread_bps": 42,
+        "rail_mode": 1,
+        "receipt_seq": 2,
+        "settled_stroops": 5000000,
+        "timestamp_sec": 1797366593,
+        "usd_micro": 210000
+      }
+    },
+    {
+      "step": "8_refresh_3_oracle_heartbeat",
+      "tx_hash": "c7ad459eec975ed09fecca349843f6fcf6cbf4183060205fc9dddaa77e1d9c92",
+      "output": {
+        "chainlink_usd_micro": 419500,
+        "median_usd_micro": 420000,
+        "redstone_usd_micro": 421000,
+        "reflector_usd_micro": 420000,
+        "spread_bps": 35,
+        "updated_at_sec": 1797366603
+      }
+    }
+  ],
+  "onchain_metrics_readback": {
+    "current_day_epoch": 20802,
+    "current_day_spent_stroops": 25000000,
+    "daily_remaining_stroops": 475000000,
+    "mpp_count": 1,
+    "total_settled_stroops": 25000000,
+    "total_settled_usd_micro": 1050000,
+    "x402_count": 1
+  },
+  "report_integrity_sha256": "920c1d189a09ebc086759341e222c7a4ab62fbb2681d7859e823ddca4d15c252"
+}

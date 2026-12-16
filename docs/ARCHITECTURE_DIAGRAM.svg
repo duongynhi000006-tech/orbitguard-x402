@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" width="1000" height="420">
+  <rect width="1000" height="420" rx="18" fill="#080f1e"/>
+  <text x="36" y="46" fill="#f8fafc" font-family="monospace" font-size="20" font-weight="bold">OrbitGuard-x402 Architecture // Stellar Hacks: Full Orbit (Soroban + x402 + MPP + 3-Oracle Guard)</text>
+  <text x="36" y="72" fill="#38bdf8" font-family="monospace" font-size="13">Deployed Stellar Testnet Soroban Contract: CC4XKNO3EC7QSHVKTNOFMB7NM2EWJU2SL5AA2VUWOMA3NE4EKNNU43HA</text>
+
+  <rect x="36" y="106" width="210" height="190" rx="12" fill="#111e36" stroke="#2563eb" stroke-width="2"/>
+  <text x="54" y="136" fill="#93c5fd" font-family="monospace" font-size="14" font-weight="bold">1. AI Agent Runtime</text>
+  <text x="54" y="164" fill="#cbd5e1" font-family="monospace" font-size="12">- Delegated Session Key</text>
+  <text x="54" y="186" fill="#cbd5e1" font-family="monospace" font-size="12">- Cold Owner Key Offline</text>
+  <text x="54" y="208" fill="#cbd5e1" font-family="monospace" font-size="12">- Slippage Cap &lt;= 100 bps</text>
+  <text x="54" y="230" fill="#cbd5e1" font-family="monospace" font-size="12">- Auto HTTP 402 Handshake</text>
+  <text x="54" y="252" fill="#22c55e" font-family="monospace" font-size="12">- Zero Private Key Exposure</text>
+
+  <rect x="284" y="106" width="220" height="190" rx="12" fill="#111e36" stroke="#0ea5e9" stroke-width="2"/>
+  <text x="302" y="136" fill="#7dd3fc" font-family="monospace" font-size="14" font-weight="bold">2. x402 / MPP Gateway</text>
+  <text x="302" y="164" fill="#cbd5e1" font-family="monospace" font-size="12">- HTTP 402 Challenge</text>
+  <text x="302" y="186" fill="#cbd5e1" font-family="monospace" font-size="12">- /v1/x402/intelligence</text>
+  <text x="302" y="208" fill="#cbd5e1" font-family="monospace" font-size="12">- /v1/mpp/token-stream</text>
+  <text x="302" y="230" fill="#cbd5e1" font-family="monospace" font-size="12">- X-Payment-Proof Verify</text>
+  <text x="302" y="252" fill="#cbd5e1" font-family="monospace" font-size="12">- Live Indexer Dashboard</text>
+
+  <rect x="542" y="106" width="220" height="190" rx="12" fill="#111e36" stroke="#22c55e" stroke-width="2"/>
+  <text x="558" y="136" fill="#86efac" font-family="monospace" font-size="14" font-weight="bold">3. Soroban Policy Vault</text>
+  <text x="558" y="164" fill="#cbd5e1" font-family="monospace" font-size="12">- Merchant Allowlist</text>
+  <text x="558" y="186" fill="#cbd5e1" font-family="monospace" font-size="12">- Per-Tx &amp; Rolling 24h Cap</text>
+  <text x="558" y="208" fill="#cbd5e1" font-family="monospace" font-size="12">- Replay Nonce (BytesN32)</text>
+  <text x="558" y="230" fill="#cbd5e1" font-family="monospace" font-size="12">- Ledger Expiry Cutoff</text>
+  <text x="558" y="252" fill="#cbd5e1" font-family="monospace" font-size="12">- Owner Pause Breaker</text>
+
+  <rect x="800" y="106" width="164" height="190" rx="12" fill="#111e36" stroke="#f59e0b" stroke-width="2"/>
+  <text x="814" y="136" fill="#fcd34d" font-family="monospace" font-size="14" font-weight="bold">4. Oracle + SAC</text>
+  <text x="814" y="164" fill="#cbd5e1" font-family="monospace" font-size="12">- Reflector Feed</text>
+  <text x="814" y="186" fill="#cbd5e1" font-family="monospace" font-size="12">- RedStone Feed</text>
+  <text x="814" y="208" fill="#cbd5e1" font-family="monospace" font-size="12">- Chainlink Feed</text>
+  <text x="814" y="230" fill="#cbd5e1" font-family="monospace" font-size="12">- Median &lt;=250bps</text>
+  <text x="814" y="252" fill="#22c55e" font-family="monospace" font-size="12">- SAC XLM Settlement</text>
+
+  <line x1="246" y1="200" x2="284" y2="200" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="504" y1="200" x2="542" y2="200" stroke="#22c55e" stroke-width="2"/>
+  <line x1="762" y1="200" x2="800" y2="200" stroke="#f59e0b" stroke-width="2"/>
+
+  <rect x="36" y="322" width="928" height="72" rx="10" fill="#0f172a" stroke="#1e293b"/>
+  <text x="54" y="352" fill="#e2e8f0" font-family="monospace" font-size="13">Verification Suite: 9/9 Native Rust Soroban Tests (cargo test) + 14/14 Python Zero-Skip Tests + 8/8 Live Stellar Testnet Txs</text>
+  <text x="54" y="376" fill="#94a3b8" font-family="monospace" font-size="12">License: Apache-2.0 (200-line canonical text) | Zero External Python Deps | One-Command Reproducible Demo</text>
+</svg>
